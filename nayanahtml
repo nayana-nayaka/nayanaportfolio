@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" 
+content="width=device-width, 
+initial-scale=1.0">
+<title>Nayana nayaka Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:hsl(242, 21%, 51%);
+    color:#f1f5f9;
+}
+
+/* Header */
+header{
+    background:#020617;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,0.6);
+}
+
+header h1{
+    font-size:38px;
+    color:#3b2f72;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    color:#e2e8f0;
+    text-decoration:none;
+    margin:12px;
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#85114f;
+}
+
+/* Sections */
+section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+/* Dark Background Colors */
+#home{
+    background:#0b0f1a;
+}
+
+#about{
+    background:#121826;
+}
+
+#skills{
+    background:#0f172a;
+}
+
+#education{
+    background:#1a1f2e;
+}
+
+#projects{
+    background:#111827;
+}
+
+#marks{
+    background:#0f1c2e;
+}
+
+#hobbies{
+    background:#1e1b2e;
+}
+
+#contact{
+    background:#1a0f2e;
+}
+
+/* Profile Image */
+#home img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    margin-top:50px;
+    border:3px solid #653033;
+    object-fit:cover;
+    box-shadow:10px 10px 20px rgba(117, 59, 18, 0.5);
+}
+
+/* Cards */
+.card{
+    width:85%;
+    margin:auto;
+    padding:30px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(8px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.4);
+}
+
+h2{
+    font-size:32px;
+    margin-bottom:20px;
+    color:#38bdf8;
+}
+
+p, li{
+    font-size:20px;
+    line-height:1.8;
+    color:#e2e8f0;
+}
+
+ul{
+    list-style:none;
+}
+
+/* Footer */
+footer{
+    background:#020617;
+    text-align:center;
+    padding:20px;
+    font-size:18px;
+    color:#94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Nayana nayaka Portfolio</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#marks">Marks</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home">
+    <h2>Hello, I'm Nayana nayaka </h2>
+    <p>Computer Science Engineering Student</p>
+    <p>Future Software Developer</p>
+    <img src="C:\Users\Admin\Documents\nayana photo.jpeg" alt="My Photo">
+</section>
+
+<section id="about">
+<div class="card">
+<h2>About Me</h2>
+<p>
+I am a passionate Computer Science Engineering student who loves coding,
+technology, and building creative projects. I enjoy learning new skills
+and improving myself every day.
+</p>
+</div>
+</section>
+
+<section id="skills">
+<div class="card">
+<h2>Skills</h2>
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>C Programming</li>
+<li>Python</li>
+<li>Java</li>
+<li>SQL</li>
+</ul>
+</div>
+</section>
+
+<section id="education">
+<div class="card">
+<h2>Education</h2>
+<p>10th Standard - Completed</p>
+<p>PUC - Completed</p>
+<p>B.E in Computer Science Engineering - Pursuing</p>
+</div>
+</section>
+
+<section id="projects">
+<div class="card">
+<h2>Projects</h2>
+<p>1. AI Based Plant Disease Detection System</p>
+<p>2. Personal Portfolio Website</p>
+<p>3. AI based Prosane Speech Analysis and Audio Suppression System</p>
+</div>
+</section>
+
+<section id="marks">
+<div class="card">
+<h2>Academic Marks</h2>
+<p>10th Percentage: 92%</p>
+<p>PUC Percentage: 75%</p>
+<p>Engineering CGPA: 7.1</p>
+</div>
+</section>
+
+<section id="hobbies">
+<div class="card">
+<h2>Hobbies</h2>
+<ul>
+<li>Listening Music</li>
+<li>Travelling</li>
+<li>Learning Coding</li>
+<li>Cooking</li>
+<li>Reading Books</li>
+</ul>
+</div>
+</section>
+
+<section id="contact">
+<div class="card">
+<h2>Contact Me</h2>
+<p>Email: nayananayaka25@gmail.com</p>
+<p>Phone: 7996816248</p>
+<p>Location: Davanagere, Karnataka, India</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Nayana nayaka | All Rights Reserved</p>
+</footer>
+</body>
+</html>
